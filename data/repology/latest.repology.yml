@@ -1,3 +1,47 @@
+- repo: amazon_2
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.83
+  origversion: 2.4.83-2.amzn2.0.2
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+- repo: amazon_2
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.83
+  origversion: 2.4.83-2.amzn2
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+- repo: amazon_2
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.91
+  origversion: 2.4.91-3.amzn2
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+- repo: amazon_2
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.97
+  origversion: 2.4.97-2.amzn2
+  status: outdated
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
 - repo: adelie_current
   subrepo: user
   srcname: libdrm
@@ -93,42 +137,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: alpine_3_17
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-dev
-  visiblename: libdrm-dev
-  version: 2.4.114
-  origversion: 2.4.114-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.114
-  origversion: 2.4.114-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: crux_37
-  subrepo: compat-32
-  srcname: libdrm-32
-  visiblename: libdrm-32
-  version: 2.4.124
-  origversion: null
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - compat-32-ports@crux.nu
 - repo: alpine_3_18
   subrepo: main
   srcname: libdrm
@@ -142,1059 +150,267 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.114
-  origversion: 2.4.114-1.el9
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.115
-  origversion: 2.4.115-1.el9
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.117
-  origversion: 2.4.117-1.el9
-  status: outdated
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: exherbo
-  subrepo: x11
-  srcname: x11-dri/libdrm
-  visiblename: x11-dri/libdrm
-  version: scm
-  origversion: null
-  status: rolling
-  summary: Direct Rendering Manager library for X.org
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - x11-dri
-- repo: fedora_39
-  subrepo: updates
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.121
-  origversion: 2.4.121-1.fc39
-  status: outdated
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.114
-  origversion: 2.4.114-3.fc39
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.120
-  origversion: 2.4.120-3.fc40
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.123
-  origversion: 2.4.123-1.fc40
-  status: outdated
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: updates
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-  visiblename: libdrm
-  version: 2.4.124
-  origversion: 2.4.124-1.fc41
-  status: outdated
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-  visiblename: libdrm
-  version: 2.4.123
-  origversion: 2.4.123-1.fc41
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-  visiblename: libdrm
-  version: 2.4.124
-  origversion: 2.4.124-2.fc42
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: updates
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-  visiblename: libdrm
-  version: 2.4.133
-  origversion: 2.4.133-1.fc42
-  status: outdated
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: nix_stable_26_05
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.133
-  origversion: null
-  status: outdated
-  summary: Direct Rendering Manager library and headers
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Direct Rendering Manager library and headers
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: openeuler_20_03_lts_sp3
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.102
-  origversion: 2.4.102-1.oe1
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_20_03_lts_sp4
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.102
-  origversion: 2.4.102-3.oe2003sp4
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp1
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-help
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.109
-  origversion: 2.4.109-7.oe2203sp1
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp3
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-help
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.109
-  origversion: 2.4.109-7.oe2203sp3
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp4
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-help
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.109
-  origversion: 2.4.109-7.oe2203sp4
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_24_03_lts
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-help
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.119
-  origversion: 2.4.119-1.oe2403
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_24_03_lts_sp1
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-help
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.119
-  origversion: 2.4.119-1.oe2403sp1
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_24_09
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-help
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.122
-  origversion: 2.4.122-1.oe2409
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_25_03
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-help
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.124
-  origversion: 2.4.124-1.oe2503
-  status: outdated
-  summary: library for direct rendering manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openkylin_1_0
-  subrepo: yangtze/main
-  srcname: libdrm
-  binnames:
-    - libdrm-dev
-    - libdrm2
-    - libdrm-common
-    - libdrm-tests
-    - libdrm2-udeb
-    - libdrm-intel1
-    - libdrm-nouveau2
-    - libdrm-radeon1
-    - libdrm-omap1
-    - libdrm-freedreno1
-    - libdrm-exynos1
-    - libdrm-tegra0
-    - libdrm-amdgpu1
-    - libdrm-etnaviv1
-  visiblename: libdrm
-  version: 2.4.114
-  origversion: 2.4.114-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - libs
-- repo: openkylin_1_0
-  subrepo: yangtze-proposed/main
-  srcname: libdrm
-  binnames:
-    - libdrm-dev
-    - libdrm2
-    - libdrm-common
-    - libdrm-tests
-    - libdrm2-udeb
-    - libdrm-intel1
-    - libdrm-nouveau2
-    - libdrm-radeon1
-    - libdrm-omap1
-    - libdrm-freedreno1
-    - libdrm-exynos1
-    - libdrm-tegra0
-    - libdrm-amdgpu1
-    - libdrm-etnaviv1
-  visiblename: libdrm
-  version: 2.4.114
-  origversion: 2.4.114-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - libs
-- repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: libdrm
-  binnames:
-    - libdrm-dev
-    - libdrm2
-    - libdrm-common
-    - libdrm-tests
-    - libdrm2-udeb
-    - libdrm-intel1
-    - libdrm-nouveau2
-    - libdrm-radeon1
-    - libdrm-omap1
-    - libdrm-freedreno1
-    - libdrm-exynos1
-    - libdrm-tegra0
-    - libdrm-amdgpu1
-    - libdrm-etnaviv1
-  visiblename: libdrm
-  version: 2.4.120
-  origversion: 2.4.120-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - libs
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: libdrm
-  binnames:
-    - libdrm-dev
-    - libdrm2
-    - libdrm-common
-    - libdrm-tests
-    - libdrm2-udeb
-    - libdrm-intel1
-    - libdrm-nouveau2
-    - libdrm-radeon1
-    - libdrm-omap1
-    - libdrm-freedreno1
-    - libdrm-exynos1
-    - libdrm-tegra0
-    - libdrm-amdgpu1
-    - libdrm-etnaviv1
-  visiblename: libdrm
-  version: 2.4.120
-  origversion: 2.4.120-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - libs
-- repo: openkylin_2_0_bedrock
-  subrepo: nile.bedrock/main
-  srcname: libdrm
-  binnames:
-    - libdrm-dev
-    - libdrm2
-    - libdrm-common
-    - libdrm-tests
-    - libdrm2-udeb
-    - libdrm-intel1
-    - libdrm-nouveau2
-    - libdrm-radeon1
-    - libdrm-omap1
-    - libdrm-freedreno1
-    - libdrm-exynos1
-    - libdrm-tegra0
-    - libdrm-amdgpu1
-    - libdrm-etnaviv1
-  visiblename: libdrm
-  version: 2.4.120
-  origversion: 2.4.120-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - libs
-- repo: starkos
+- repo: alpine_3_18
   subrepo: main
   srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: 2.4.134-1
-  status: newest
-  summary: Provides a user space library for accessing the DRM, direct rendering manager, on operating systems that support the ioctl interface
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.115
+  origversion: 2.4.115-r4
+  status: outdated
+  summary: Userspace interface to kernel DRM services (development files)
   maintainers:
-    - starkos@disroot.org
-- repo: pkgsrc_2026_3
-  srcname: x11/libdrm
-  binname: libdrm
-  visiblename: x11/libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-tests
+  visiblename: libdrm-tests
+  version: 2.4.115
+  origversion: 2.4.115-r4
+  status: outdated
   summary: Userspace interface to kernel DRM services
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - x11
-- repo: pkgsrc_current
-  srcname: x11/libdrm
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: main
+  srcname: libdrm
   binname: libdrm
-  visiblename: x11/libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
+  visiblename: libdrm
+  version: 2.4.118
+  origversion: 2.4.118-r0
+  status: outdated
   summary: Userspace interface to kernel DRM services
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - x11
-- repo: pld
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: 2.4.134-1
-  status: newest
-- repo: ptxdist
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
+    - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: stalix_dev
-  srcname: bin/modetest
-  binname: bin/modetest
-  visiblename: bin/modetest
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: solus
+- repo: alpine_3_19
+  subrepo: main
   srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Direct Rendering Manager API + Library
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.118
+  origversion: 2.4.118-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services (development files)
   maintainers:
-    - traceyc.dev@tlcnet.info
+    - ncopa@alpinelinux.org
   licenses:
     - MIT
-  categories:
-    - xorg.display
-- repo: solus
+- repo: alpine_3_19
+  subrepo: main
   srcname: libdrm
-  binname: libdrm-32bit
-  visiblename: libdrm-32bit
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: 32-bit libraries for libdrm
-  maintainers:
-    - traceyc.dev@tlcnet.info
-  licenses:
-    - MIT
-  categories:
-    - emul32
-- repo: solus
-  srcname: libdrm
-  binname: libdrm-32bit-dbginfo
-  visiblename: libdrm-32bit-dbginfo
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: 32-bit debug symbols for libdrm
-  maintainers:
-    - traceyc.dev@tlcnet.info
-  licenses:
-    - MIT
-  categories:
-    - debug
-- repo: solus
-  srcname: libdrm
-  binname: libdrm-32bit-devel
-  visiblename: libdrm-32bit-devel
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Development files for 32-bit libdrm
-  maintainers:
-    - traceyc.dev@tlcnet.info
-  licenses:
-    - MIT
-  categories:
-    - programming.devel
-- repo: solus
-  srcname: libdrm
-  binname: libdrm-dbginfo
-  visiblename: libdrm-dbginfo
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Debug symbols for libdrm
-  maintainers:
-    - traceyc.dev@tlcnet.info
-  licenses:
-    - MIT
-  categories:
-    - debug
-- repo: solus
-  srcname: libdrm
-  binname: libdrm-devel
-  visiblename: libdrm-devel
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Development files for libdrm
-  maintainers:
-    - traceyc.dev@tlcnet.info
-  licenses:
-    - MIT
-  categories:
-    - programming.devel
-- repo: spack
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - wdconinc@spack
-  licenses:
-    - MIT
-- repo: stalix
-  srcname: bin/modetest
-  binname: bin/modetest
-  visiblename: bin/modetest
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix
-  srcname: lib/drm/data
-  binname: lib/drm/data
-  visiblename: lib/drm/data
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
-- repo: stalix_dev
-  srcname: lib/drm/data
-  binname: lib/drm/data
-  visiblename: lib/drm/data
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
-- repo: stalix_dev
-  srcname: lib/drm
-  binname: lib/drm
-  visiblename: lib/drm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
-- repo: starkos
-  subrepo: multilib
-  srcname: libdrm-32
-  visiblename: libdrm-32
-  version: 2.4.134
-  origversion: 2.4.134-1
-  status: newest
-  summary: User space library for accessing the DRM, on operating systems that support the ioctl interface (32bit)
-  maintainers:
-    - starkos@disroot.org
-- repo: t2
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Low-level user-space library for the DRM/KMS subsystem
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - OpenSource
-  categories:
-    - base/x11
-- repo: termux
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
+  binname: libdrm-tests
+  visiblename: libdrm-tests
+  version: 2.4.118
+  origversion: 2.4.118-r0
+  status: outdated
   summary: Userspace interface to kernel DRM services
   maintainers:
-    - termux@github
-- repo: tincan
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.120
+  origversion: 2.4.120-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: altsisyphus
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-debuginfo
+    - libdrm-devel
+    - libdrm-utils
+    - libdrm-utils-debuginfo
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: 1:2.4.134-alt1
+  status: newest
+  summary: Userspace interface to kernel DRM service
+  maintainers:
+    - shrek@altlinux.ru
+  licenses:
+    - MIT
+  categories:
+    - System/Libraries
+- repo: alpine_3_20
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.120
+  origversion: 2.4.120-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-tests
+  visiblename: libdrm-tests
+  version: 2.4.120
+  origversion: 2.4.120-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.123
+  origversion: 2.4.123-r1
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.123
+  origversion: 2.4.123-r1
+  status: outdated
+  summary: Userspace interface to kernel DRM services (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: manjaro_stable
   subrepo: extra
   srcname: libdrm
+  binname: libdrm
   visiblename: libdrm
-  version: 2.4.125
-  origversion: null
+  version: 2.4.134
+  origversion: 2.4.134-1
+  status: newest
+  summary: Userspace interface to kernel DRM services
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-tests
+  visiblename: libdrm-tests
+  version: 2.4.123
+  origversion: 2.4.123-r1
   status: outdated
+  summary: Userspace interface to kernel DRM services
   maintainers:
-    - avs.origami@gmail.com
-- repo: ubi_8
-  subrepo: appstream
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.124
+  origversion: 2.4.124-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.124
+  origversion: 2.4.124-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-tests
+  visiblename: libdrm-tests
+  version: 2.4.124
+  origversion: 2.4.124-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.131
+  origversion: 2.4.131-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.131
+  origversion: 2.4.131-r0
+  status: outdated
+  summary: Userspace interface to kernel DRM services (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: amazon_1
+  subrepo: main
   srcname: libdrm
   visiblename: libdrm
-  version: 2.4.115
-  origversion: 2.4.115-2.el8
+  version: 2.4.82
+  origversion: 2.4.82-1.14.amzn1
   status: outdated
   summary: Direct Rendering Manager runtime library
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.109
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.109
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: nix_stable_25_05
+- repo: amazon_2
   srcname: libdrm
   visiblename: libdrm
-  version: 2.4.125
-  origversion: null
-  status: outdated
-  summary: Direct Rendering Manager library and headers
-  maintainers:
-    - dev.primeos@gmail.com
-  licenses:
-    - MIT
-- repo: gentoo
-  srcname: x11-libs/libdrm
-  visiblename: x11-libs/libdrm
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: X.Org libdrm library
-  maintainers:
-    - x11@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - x11-libs
-- repo: liguros_develop
-  srcname: x11-libs/libdrm
-  visiblename: x11-libs/libdrm
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: X.Org libdrm library
-  maintainers:
-    - x11@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - x11-libs
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.108
-  origversion: 2.4.108-1.el9
+  version: 2.4.74
+  origversion: 2.4.74-1.amzn2
   status: legacy
   summary: Direct Rendering Manager runtime library
   licenses:
     - MIT
   categories:
-    - Unspecified
-- repo: crux_38
-  subrepo: xorg
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - xorg-ports@crux.nu
-- repo: alpine_3_18
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-dev
-  visiblename: libdrm-dev
-  version: 2.4.115
-  origversion: 2.4.115-r4
-  status: outdated
-  summary: Userspace interface to kernel DRM services (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-tests
-  visiblename: libdrm-tests
-  version: 2.4.115
-  origversion: 2.4.115-r4
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.118
-  origversion: 2.4.118-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-dev
-  visiblename: libdrm-dev
-  version: 2.4.118
-  origversion: 2.4.118-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-tests
-  visiblename: libdrm-tests
-  version: 2.4.118
-  origversion: 2.4.118-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.120
-  origversion: 2.4.120-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-dev
-  visiblename: libdrm-dev
-  version: 2.4.120
-  origversion: 2.4.120-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-tests
-  visiblename: libdrm-tests
-  version: 2.4.120
-  origversion: 2.4.120-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.123
-  origversion: 2.4.123-r1
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-dev
-  visiblename: libdrm-dev
-  version: 2.4.123
-  origversion: 2.4.123-r1
-  status: outdated
-  summary: Userspace interface to kernel DRM services (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-tests
-  visiblename: libdrm-tests
-  version: 2.4.123
-  origversion: 2.4.123-r1
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.124
-  origversion: 2.4.124-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-dev
-  visiblename: libdrm-dev
-  version: 2.4.124
-  origversion: 2.4.124-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-tests
-  visiblename: libdrm-tests
-  version: 2.4.124
-  origversion: 2.4.124-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.131
-  origversion: 2.4.131-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: libdrm
-  binname: libdrm-dev
-  visiblename: libdrm-dev
-  version: 2.4.131
-  origversion: 2.4.131-r0
-  status: outdated
-  summary: Userspace interface to kernel DRM services (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
+    - System Environment/Libraries
 - repo: alpine_3_23
   subrepo: main
   srcname: libdrm
@@ -1247,15 +463,43 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: artix
-  subrepo: world
+- repo: alpine_3_25
+  subrepo: main
   srcname: libdrm
   binname: libdrm
   visiblename: libdrm
   version: 2.4.134
-  origversion: 2.4.134-1.1
+  origversion: 2.4.134-r0
   status: newest
   summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.134
+  origversion: 2.4.134-r0
+  status: newest
+  summary: Userspace interface to kernel DRM services (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: libdrm
+  binname: libdrm-tests
+  visiblename: libdrm-tests
+  version: 2.4.134
+  origversion: 2.4.134-r0
+  status: newest
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - ncopa@alpinelinux.org
   licenses:
     - MIT
 - repo: alpine_edge
@@ -1316,92 +560,6 @@
     - MIT
   categories:
     - System/Libraries
-- repo: altsisyphus
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-debuginfo
-    - libdrm-devel
-    - libdrm-utils
-    - libdrm-utils-debuginfo
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: 1:2.4.134-alt1
-  status: newest
-  summary: Userspace interface to kernel DRM service
-  maintainers:
-    - shrek@altlinux.ru
-  licenses:
-    - MIT
-  categories:
-    - System/Libraries
-- repo: amazon_1
-  subrepo: main
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.82
-  origversion: 2.4.82-1.14.amzn1
-  status: outdated
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: amazon_2
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.74
-  origversion: 2.4.74-1.amzn2
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-- repo: amazon_2
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.83
-  origversion: 2.4.83-2.amzn2.0.2
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-- repo: amazon_2
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.83
-  origversion: 2.4.83-2.amzn2
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-- repo: amazon_2
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.91
-  origversion: 2.4.91-3.amzn2
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-- repo: amazon_2
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.97
-  origversion: 2.4.97-2.amzn2
-  status: outdated
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
 - repo: aosc
   srcname: runtime-display/libdrm
   binname: libdrm
@@ -1476,12 +634,6 @@
   maintainers:
     - debian-x@lists.debian.org
     - aboll@debian.org
-- repo: conancenter
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.109
-  origversion: null
-  status: legacy
 - repo: apertis_v2025
   subrepo: v2025/target
   srcname: libdrm
@@ -1558,17 +710,6 @@
     - debian-x@lists.debian.org
     - aboll@debian.org
 - repo: arch
-  subrepo: extra
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: 2.4.134-1
-  status: newest
-  summary: Userspace interface to kernel DRM services
-  licenses:
-    - MIT
-- repo: arch
   subrepo: multilib
   srcname: lib32-libdrm
   binname: lib32-libdrm
@@ -1577,6 +718,17 @@
   origversion: 2.4.134-1
   status: newest
   summary: Userspace interface to kernel DRM services (32-bit)
+  licenses:
+    - MIT
+- repo: arch
+  subrepo: extra
+  srcname: libdrm
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: 2.4.134-1
+  status: newest
+  summary: Userspace interface to kernel DRM services
   licenses:
     - MIT
 - repo: aur
@@ -1591,18 +743,6 @@
     - pauliinamakinen@aur
   licenses:
     - custom
-- repo: pkgsrc_2026_2
-  srcname: x11/libdrm
-  binname: libdrm
-  visiblename: x11/libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Userspace interface to kernel DRM services
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - x11
 - repo: aur
   srcname: android-armv7a-eabi-libdrm
   binname: android-armv7a-eabi-libdrm
@@ -1675,16 +815,17 @@
     - lone_wolf@aur
   licenses:
     - custom
-- repo: crux_37
-  subrepo: xorg
+- repo: artix
+  subrepo: world
   srcname: libdrm
+  binname: libdrm
   visiblename: libdrm
-  version: 2.4.124
-  origversion: null
-  status: outdated
+  version: 2.4.134
+  origversion: 2.4.134-1.1
+  status: newest
   summary: Userspace interface to kernel DRM services
-  maintainers:
-    - xorg-ports@crux.nu
+  licenses:
+    - MIT
 - repo: artix
   subrepo: lib32
   srcname: lib32-libdrm
@@ -1910,7 +1051,7 @@
   visiblename: libdrm
   version: 2.4.128
   origversion: 2.4.128-1.el9
-  status: outdated
+  status: legacy
   summary: Direct Rendering Manager runtime library
   maintainers:
     - builder@centos.org
@@ -1930,7 +1071,27 @@
   visiblename: libdrm
   version: 2.4.128
   origversion: 2.4.128-1.el9
-  status: outdated
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  maintainers:
+    - builder@centos.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: centos_stream_9
+  subrepo: BaseOS
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: 2.4.134-1.el9
+  status: newest
   summary: Direct Rendering Manager runtime library
   maintainers:
     - builder@centos.org
@@ -2010,7 +1171,7 @@
   visiblename: libdrm
   version: 2.4.128
   origversion: 2.4.128-1.el10
-  status: outdated
+  status: legacy
   summary: Direct Rendering Manager runtime library
   maintainers:
     - builder@centos.org
@@ -2030,7 +1191,27 @@
   visiblename: libdrm
   version: 2.4.128
   origversion: 2.4.128-1.el10
-  status: outdated
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  maintainers:
+    - builder@centos.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: centos_stream_10
+  subrepo: BaseOS
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: 2.4.134-1.el10
+  status: newest
   summary: Direct Rendering Manager runtime library
   maintainers:
     - builder@centos.org
@@ -2104,6 +1285,42 @@
   version: 2.4.114
   origversion: null
   status: legacy
+- repo: conancenter
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.109
+  origversion: null
+  status: legacy
+- repo: crux_37
+  subrepo: xorg
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.124
+  origversion: null
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - xorg-ports@crux.nu
+- repo: crux_37
+  subrepo: compat-32
+  srcname: libdrm-32
+  visiblename: libdrm-32
+  version: 2.4.124
+  origversion: null
+  status: outdated
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - compat-32-ports@crux.nu
+- repo: crux_38
+  subrepo: xorg
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - xorg-ports@crux.nu
 - repo: crux_38
   subrepo: compat-32
   srcname: libdrm-32
@@ -2222,42 +1439,6 @@
     - aboll@debian.org
   categories:
     - libs
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.111
-  origversion: 2.4.111-1.el9
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: libdrm
-  binnames:
-    - libdrm
-    - libdrm-devel
-    - drm-utils
-    - libdrm-debuginfo
-    - libdrm-debugsource
-  visiblename: libdrm
-  version: 2.4.108
-  origversion: 2.4.108-1.el9
-  status: legacy
-  summary: Direct Rendering Manager runtime library
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: debian_14
   subrepo: forky/main
   srcname: libdrm
@@ -2366,18 +1547,6 @@
     - aboll@debian.org
   categories:
     - libs
-- repo: exherbo
-  subrepo: x11
-  srcname: x11-dri/libdrm
-  visiblename: x11-dri/libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: Direct Rendering Manager library for X.org
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - x11-dri
 - repo: debian_unstable
   subrepo: sid/main
   srcname: libdrm
@@ -2623,18 +1792,191 @@
     - MIT
   categories:
     - Unspecified
-- repo: nix_stable_24_11
+- repo: eurolinux_9
+  subrepo: appstream
   srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
   visiblename: libdrm
-  version: 2.4.123
-  origversion: null
-  status: outdated
-  summary: Direct Rendering Manager library and headers
-  maintainers:
-    - dev.primeos@gmail.com
+  version: 2.4.108
+  origversion: 2.4.108-1.el9
+  status: legacy
+  summary: Direct Rendering Manager runtime library
   licenses:
     - MIT
-- repo: fedora_43
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.111
+  origversion: 2.4.111-1.el9
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.114
+  origversion: 2.4.114-1.el9
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.115
+  origversion: 2.4.115-1.el9
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.117
+  origversion: 2.4.117-1.el9
+  status: outdated
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.108
+  origversion: 2.4.108-1.el9
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: exherbo
+  subrepo: x11
+  srcname: x11-dri/libdrm
+  visiblename: x11-dri/libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Direct Rendering Manager library for X.org
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - x11-dri
+- repo: exherbo
+  subrepo: x11
+  srcname: x11-dri/libdrm
+  visiblename: x11-dri/libdrm
+  version: scm
+  origversion: null
+  status: rolling
+  summary: Direct Rendering Manager library for X.org
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - x11-dri
+- repo: fedora_40
+  subrepo: updates
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.123
+  origversion: 2.4.123-1.fc40
+  status: outdated
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.120
+  origversion: 2.4.120-3.fc40
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+  visiblename: libdrm
+  version: 2.4.124
+  origversion: 2.4.124-1.fc41
+  status: outdated
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_41
   subrepo: release
   srcname: libdrm
   binnames:
@@ -2642,8 +1984,40 @@
     - libdrm-devel
     - drm-utils
   visiblename: libdrm
-  version: 2.4.125
-  origversion: 2.4.125-2.fc43
+  version: 2.4.123
+  origversion: 2.4.123-1.fc41
+  status: legacy
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+  visiblename: libdrm
+  version: 2.4.133
+  origversion: 2.4.133-1.fc42
+  status: outdated
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+  visiblename: libdrm
+  version: 2.4.124
+  origversion: 2.4.124-2.fc42
   status: legacy
   summary: Direct Rendering Manager runtime library
   licenses:
@@ -2666,7 +2040,7 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: release
   srcname: libdrm
   binnames:
@@ -2674,8 +2048,8 @@
     - libdrm-devel
     - drm-utils
   visiblename: libdrm
-  version: 2.4.131
-  origversion: 2.4.131-1.fc44
+  version: 2.4.125
+  origversion: 2.4.125-2.fc43
   status: legacy
   summary: Direct Rendering Manager runtime library
   licenses:
@@ -2693,6 +2067,22 @@
   version: 2.4.134
   origversion: 2.4.134-1.fc44
   status: newest
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+  visiblename: libdrm
+  version: 2.4.131
+  origversion: 2.4.131-1.fc44
+  status: legacy
   summary: Direct Rendering Manager runtime library
   licenses:
     - MIT
@@ -2769,6 +2159,19 @@
 - repo: gentoo
   srcname: x11-libs/libdrm
   visiblename: x11-libs/libdrm
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: X.Org libdrm library
+  maintainers:
+    - x11@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - x11-libs
+- repo: gentoo
+  srcname: x11-libs/libdrm
+  visiblename: x11-libs/libdrm
   version: 2.4.134
   origversion: null
   status: newest
@@ -2809,17 +2212,6 @@
   origversion: null
   status: newest
   summary: Library for accessing the direct rendering manager
-- repo: nix_stable_25_11
-  srcname: libdrm
-  visiblename: libdrm
-  version: 2.4.129
-  origversion: null
-  status: outdated
-  summary: Direct Rendering Manager library and headers
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
 - repo: kali_rolling
   subrepo: main
   srcname: libdrm
@@ -2880,7 +2272,7 @@
     - libdrm-etnaviv1
   visiblename: libdrm
   version: 2.4.134
-  origversion: 2.4.134-3+24.04+noble+stable+build2
+  origversion: 2.4.134-3+24.04+noble+stable+build3
   status: newest
   maintainers:
     - neon@kde.org
@@ -2905,7 +2297,7 @@
     - libdrm-etnaviv1
   visiblename: libdrm
   version: 2.4.134
-  origversion: 2.4.134-3+24.04+noble+stable+build1
+  origversion: 2.4.134-3+24.04+noble+stable+build2
   status: newest
   maintainers:
     - neon@kde.org
@@ -3098,6 +2490,19 @@
 - repo: liguros_develop
   srcname: x11-libs/libdrm
   visiblename: x11-libs/libdrm
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: X.Org libdrm library
+  maintainers:
+    - x11@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - x11-libs
+- repo: liguros_develop
+  srcname: x11-libs/libdrm
+  visiblename: x11-libs/libdrm
   version: 2.4.134
   origversion: null
   status: newest
@@ -3129,6 +2534,17 @@
     - MIT
   categories:
     - System/Libraries
+- repo: nix_unstable
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Direct Rendering Manager library and headers
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: mageia_10
   subrepo: core/release
   srcname: libdrm
@@ -3178,17 +2594,17 @@
   categories:
     - System/Libraries
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
+  subrepo: multilib
+  srcname: lib32-libdrm
+  binname: lib32-libdrm
+  visiblename: lib32-libdrm
   version: 2.4.134
   origversion: 2.4.134-1
   status: newest
-  summary: Userspace interface to kernel DRM services
+  summary: Userspace interface to kernel DRM services (32-bit)
   licenses:
     - MIT
-- repo: manjaro_stable
+- repo: manjaro_testing
   subrepo: multilib
   srcname: lib32-libdrm
   binname: lib32-libdrm
@@ -3208,17 +2624,6 @@
   origversion: 2.4.134-1
   status: newest
   summary: Userspace interface to kernel DRM services
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: multilib
-  srcname: lib32-libdrm
-  binname: lib32-libdrm
-  visiblename: lib32-libdrm
-  version: 2.4.134
-  origversion: 2.4.134-1
-  status: newest
-  summary: Userspace interface to kernel DRM services (32-bit)
   licenses:
     - MIT
 - repo: manjaro_unstable
@@ -3308,6 +2713,357 @@
     - dev.primeos@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_24_11
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.123
+  origversion: null
+  status: outdated
+  summary: Direct Rendering Manager library and headers
+  maintainers:
+    - dev.primeos@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.125
+  origversion: null
+  status: outdated
+  summary: Direct Rendering Manager library and headers
+  maintainers:
+    - dev.primeos@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.129
+  origversion: null
+  status: outdated
+  summary: Direct Rendering Manager library and headers
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.133
+  origversion: null
+  status: outdated
+  summary: Direct Rendering Manager library and headers
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Direct Rendering Manager library and headers
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: slackware_15_0
+  subrepo: slackware
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.109
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware_current
+  subrepo: slackware
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: openeuler_20_03_lts_sp3
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.102
+  origversion: 2.4.102-1.oe1
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_20_03_lts_sp4
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.102
+  origversion: 2.4.102-3.oe2003sp4
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_22_03_lts_sp3
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-help
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.109
+  origversion: 2.4.109-7.oe2203sp3
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_22_03_lts_sp4
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-help
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.109
+  origversion: 2.4.109-7.oe2203sp4
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_24_03_lts
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-help
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.119
+  origversion: 2.4.119-1.oe2403
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_24_03_lts_sp1
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-help
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.119
+  origversion: 2.4.119-1.oe2403sp1
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_24_09
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-help
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.122
+  origversion: 2.4.122-1.oe2409
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openeuler_25_03
+  srcname: libdrm
+  binnames:
+    - libdrm
+    - libdrm-devel
+    - drm-utils
+    - libdrm-help
+    - libdrm-debuginfo
+    - libdrm-debugsource
+  visiblename: libdrm
+  version: 2.4.124
+  origversion: 2.4.124-1.oe2503
+  status: outdated
+  summary: library for direct rendering manager
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: openkylin_1_0
+  subrepo: yangtze/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm-common
+    - libdrm-tests
+    - libdrm2-udeb
+    - libdrm-intel1
+    - libdrm-nouveau2
+    - libdrm-radeon1
+    - libdrm-omap1
+    - libdrm-freedreno1
+    - libdrm-exynos1
+    - libdrm-tegra0
+    - libdrm-amdgpu1
+    - libdrm-etnaviv1
+  visiblename: libdrm
+  version: 2.4.114
+  origversion: 2.4.114-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - libs
+- repo: openkylin_1_0
+  subrepo: yangtze-proposed/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm-common
+    - libdrm-tests
+    - libdrm2-udeb
+    - libdrm-intel1
+    - libdrm-nouveau2
+    - libdrm-radeon1
+    - libdrm-omap1
+    - libdrm-freedreno1
+    - libdrm-exynos1
+    - libdrm-tegra0
+    - libdrm-amdgpu1
+    - libdrm-etnaviv1
+  visiblename: libdrm
+  version: 2.4.114
+  origversion: 2.4.114-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - libs
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm-common
+    - libdrm-tests
+    - libdrm2-udeb
+    - libdrm-intel1
+    - libdrm-nouveau2
+    - libdrm-radeon1
+    - libdrm-omap1
+    - libdrm-freedreno1
+    - libdrm-exynos1
+    - libdrm-tegra0
+    - libdrm-amdgpu1
+    - libdrm-etnaviv1
+  visiblename: libdrm
+  version: 2.4.120
+  origversion: 2.4.120-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - libs
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm-common
+    - libdrm-tests
+    - libdrm2-udeb
+    - libdrm-intel1
+    - libdrm-nouveau2
+    - libdrm-radeon1
+    - libdrm-omap1
+    - libdrm-freedreno1
+    - libdrm-exynos1
+    - libdrm-tegra0
+    - libdrm-amdgpu1
+    - libdrm-etnaviv1
+  visiblename: libdrm
+  version: 2.4.120
+  origversion: 2.4.120-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - libs
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.109
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: openkylin_2_0_bedrock
+  subrepo: nile.bedrock/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm-common
+    - libdrm-tests
+    - libdrm2-udeb
+    - libdrm-intel1
+    - libdrm-nouveau2
+    - libdrm-radeon1
+    - libdrm-omap1
+    - libdrm-freedreno1
+    - libdrm-exynos1
+    - libdrm-tegra0
+    - libdrm-amdgpu1
+    - libdrm-etnaviv1
+  visiblename: libdrm
+  version: 2.4.120
+  origversion: 2.4.120-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - libs
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: libdrm
@@ -3370,7 +3126,7 @@
     - libdrm-devel
   visiblename: libdrm
   version: 2.4.134
-  origversion: 1:2.4.134-1mamba
+  origversion: 1:2.4.134-2mamba
   status: newest
   summary: A library interface to Linux DRM (Direct Rendering Manager)
   maintainers:
@@ -3478,17 +3234,6 @@
     - MIT
   categories:
     - Development/Libraries/X11
-- repo: stalix
-  srcname: lib/drm
-  binname: lib/drm
-  visiblename: lib/drm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: libdrm
@@ -3504,7 +3249,7 @@
     - libdrm_amdgpu1
   visiblename: libdrm
   version: 2.4.134
-  origversion: 2.4.134-2.2
+  origversion: 2.4.134-2.3
   status: newest
   summary: Userspace Interface for Kernel DRM Services
   licenses:
@@ -3523,6 +3268,15 @@
     - lucian.cristian@gmail.com
   categories:
     - libs
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.109
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: openwrt_24_10_x86_64
   subrepo: packages
   srcname: feeds/packages/libs/libdrm
@@ -3546,17 +3300,6 @@
   maintainers:
     - oren@taumoda.com
     - xdavius@github.com
-- repo: parabola
-  subrepo: extra
-  srcname: libdrm
-  binname: libdrm
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: 2.4.134-1
-  status: newest
-  summary: Userspace interface to kernel DRM services
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: libdrm
@@ -3661,6 +3404,56 @@
     - MIT
   categories:
     - library
+- repo: pkgsrc_2026_2
+  srcname: x11/libdrm
+  binname: libdrm
+  visiblename: x11/libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - x11
+- repo: pkgsrc_2026_3
+  srcname: x11/libdrm
+  binname: libdrm
+  visiblename: x11/libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - x11
+- repo: pkgsrc_current
+  srcname: x11/libdrm
+  binname: libdrm
+  visiblename: x11/libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - x11
+- repo: pld
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: 2.4.134-1
+  status: newest
+- repo: ptxdist
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: libdrm
@@ -3742,6 +3535,18 @@
     - aboll@debian.org
   categories:
     - libs
+- repo: ubi_8
+  subrepo: appstream
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.115
+  origversion: 2.4.115-2.el8
+  status: outdated
+  summary: Direct Rendering Manager runtime library
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: raspbian_stable
   subrepo: main
   srcname: libdrm
@@ -3907,10 +3712,10 @@
 - repo: side
   srcname: runtime/_base_/libdrm
   visiblename: libdrm
-  version: 2.4.128
+  version: 2.4.134
   origversion: null
-  status: outdated
-  summary: Userspace library for drm.
+  status: newest
+  summary: A Direct Rendering Manager library and headers.
   maintainers:
     - uglyside@yandex.ru
   licenses:
@@ -4023,48 +3828,372 @@
     - aboll@debian.org
   categories:
     - libs
-- repo: slackware_15_0
-  subrepo: slackware
+- repo: slitaz_i486
+  srcname: libdrm
   binname: libdrm
   visiblename: libdrm
-  version: 2.4.109
+  version: 2.4.100
   origversion: null
   status: outdated
+  summary: Freedesktop DRM Library.
   maintainers:
-    - volkerdi@slackware.com
-- repo: slackware_current
-  subrepo: slackware
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: slitaz_i486
+  srcname: libdrm
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.100
+  origversion: null
+  status: outdated
+  summary: Lib DRM - development files. (development files)
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - development
+- repo: slitaz_i486
+  srcname: libdrm
+  binname: libdrm-intel
+  visiblename: libdrm-intel
+  version: 2.4.100
+  origversion: null
+  status: outdated
+  summary: Freedesktop DRM Library (intel library).
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: slitaz_i486
+  srcname: libdrm
+  binname: libdrm-nouveau
+  visiblename: libdrm-nouveau
+  version: 2.4.100
+  origversion: null
+  status: outdated
+  summary: Freedesktop DRM Library (nouveau library).
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: slitaz_i486
+  srcname: libdrm
+  binname: libdrm-radeon
+  visiblename: libdrm-radeon
+  version: 2.4.100
+  origversion: null
+  status: outdated
+  summary: Freedesktop DRM Library (radeon library).
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: slitaz_x86_64
+  srcname: libdrm
   binname: libdrm
   visiblename: libdrm
   version: 2.4.134
   origversion: null
   status: newest
+  summary: Freedesktop DRM Library.
   maintainers:
-    - volkerdi@slackware.com
-- repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: libdrm
-  binnames:
-    - libdrm-dev
-    - libdrm2
-    - libdrm2-udeb
-    - libdrm2-dbg
-    - libdrm-intel1
-    - libdrm-intel1-dbg
-    - libdrm-nouveau2
-    - libdrm-nouveau2-dbg
-    - libdrm-radeon1
-    - libdrm-radeon1-dbg
-    - libdrm-omap1
-    - libdrm-omap1-dbg
-  visiblename: libdrm
-  version: 2.4.52
-  origversion: 2.4.52-1
-  status: legacy
-  maintainers:
-    - debian-x@lists.debian.org
+    - pankso@slitaz.org
+  licenses:
+    - MIT
   categories:
-    - x11
+    - x-window
+- repo: slitaz_x86_64
+  srcname: libdrm
+  binname: libdrm-dev
+  visiblename: libdrm-dev
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Lib DRM - development files. (development files)
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - development
+- repo: slitaz_x86_64
+  srcname: libdrm
+  binname: libdrm-amdgpu
+  visiblename: libdrm-amdgpu
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Freedesktop DRM Library (amdgpu library).
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: slitaz_x86_64
+  srcname: libdrm
+  binname: libdrm-intel
+  visiblename: libdrm-intel
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Freedesktop DRM Library (intel library).
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: slitaz_x86_64
+  srcname: libdrm
+  binname: libdrm-nouveau
+  visiblename: libdrm-nouveau
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Freedesktop DRM Library (nouveau library).
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: slitaz_x86_64
+  srcname: libdrm
+  binname: libdrm-radeon
+  visiblename: libdrm-radeon
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Freedesktop DRM Library (radeon library).
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - x-window
+- repo: solus
+  srcname: libdrm
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Direct Rendering Manager API + Library
+  maintainers:
+    - traceyc.dev@tlcnet.info
+  licenses:
+    - MIT
+  categories:
+    - xorg.display
+- repo: solus
+  srcname: libdrm
+  binname: libdrm-32bit
+  visiblename: libdrm-32bit
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: 32-bit libraries for libdrm
+  maintainers:
+    - traceyc.dev@tlcnet.info
+  licenses:
+    - MIT
+  categories:
+    - emul32
+- repo: solus
+  srcname: libdrm
+  binname: libdrm-32bit-dbginfo
+  visiblename: libdrm-32bit-dbginfo
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: 32-bit debug symbols for libdrm
+  maintainers:
+    - traceyc.dev@tlcnet.info
+  licenses:
+    - MIT
+  categories:
+    - debug
+- repo: solus
+  srcname: libdrm
+  binname: libdrm-32bit-devel
+  visiblename: libdrm-32bit-devel
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Development files for 32-bit libdrm
+  maintainers:
+    - traceyc.dev@tlcnet.info
+  licenses:
+    - MIT
+  categories:
+    - programming.devel
+- repo: solus
+  srcname: libdrm
+  binname: libdrm-dbginfo
+  visiblename: libdrm-dbginfo
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Debug symbols for libdrm
+  maintainers:
+    - traceyc.dev@tlcnet.info
+  licenses:
+    - MIT
+  categories:
+    - debug
+- repo: solus
+  srcname: libdrm
+  binname: libdrm-devel
+  visiblename: libdrm-devel
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Development files for libdrm
+  maintainers:
+    - traceyc.dev@tlcnet.info
+  licenses:
+    - MIT
+  categories:
+    - programming.devel
+- repo: spack
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - wdconinc@spack
+  licenses:
+    - MIT
+- repo: stalix
+  srcname: bin/modetest
+  binname: bin/modetest
+  visiblename: bin/modetest
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix
+  srcname: lib/drm/data
+  binname: lib/drm/data
+  visiblename: lib/drm/data
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
+- repo: stalix
+  srcname: lib/drm
+  binname: lib/drm
+  visiblename: lib/drm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
+- repo: stalix_dev
+  srcname: bin/modetest
+  binname: bin/modetest
+  visiblename: bin/modetest
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: lib/drm/data
+  binname: lib/drm/data
+  visiblename: lib/drm/data
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
+- repo: stalix_dev
+  srcname: lib/drm
+  binname: lib/drm
+  visiblename: lib/drm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - lib
+- repo: starkos
+  subrepo: main
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: 2.4.134-1
+  status: newest
+  summary: Provides a user space library for accessing the DRM, direct rendering manager, on operating systems that support the ioctl interface
+  maintainers:
+    - starkos@disroot.org
+- repo: starkos
+  subrepo: multilib
+  srcname: libdrm-32
+  visiblename: libdrm-32
+  version: 2.4.134
+  origversion: 2.4.134-1
+  status: newest
+  summary: User space library for accessing the DRM, on operating systems that support the ioctl interface (32bit)
+  maintainers:
+    - starkos@disroot.org
+- repo: t2
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Low-level user-space library for the DRM/KMS subsystem
+  maintainers:
+    - rene@exactco.de
+  licenses:
+    - OpenSource
+  categories:
+    - base/x11
+- repo: termux
+  srcname: libdrm
+  binname: libdrm
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: null
+  status: newest
+  summary: Userspace interface to kernel DRM services
+  maintainers:
+    - termux@github
+- repo: tincan
+  subrepo: extra
+  srcname: libdrm
+  visiblename: libdrm
+  version: 2.4.125
+  origversion: null
+  status: outdated
+  maintainers:
+    - avs.origami@gmail.com
 - repo: ubuntu_14_04
   subrepo: trusty-updates/main
   srcname: libdrm
@@ -4096,6 +4225,30 @@
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - andreas.boll.dev@gmail.com
+  categories:
+    - x11
+- repo: ubuntu_14_04
+  subrepo: trusty/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm2-udeb
+    - libdrm2-dbg
+    - libdrm-intel1
+    - libdrm-intel1-dbg
+    - libdrm-nouveau2
+    - libdrm-nouveau2-dbg
+    - libdrm-radeon1
+    - libdrm-radeon1-dbg
+    - libdrm-omap1
+    - libdrm-omap1-dbg
+  visiblename: libdrm
+  version: 2.4.52
+  origversion: 2.4.52-1
+  status: legacy
+  maintainers:
+    - debian-x@lists.debian.org
   categories:
     - x11
 - repo: ubuntu_16_04
@@ -4211,33 +4364,6 @@
   categories:
     - x11
 - repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: libdrm
-  binnames:
-    - libdrm-dev
-    - libdrm2
-    - libdrm-common
-    - libdrm-tests
-    - libdrm2-udeb
-    - libdrm-intel1
-    - libdrm-nouveau2
-    - libdrm-radeon1
-    - libdrm-omap1
-    - libdrm-freedreno1
-    - libdrm-exynos1
-    - libdrm-tegra0
-    - libdrm-amdgpu1
-    - libdrm-etnaviv1
-  visiblename: libdrm
-  version: 2.4.107
-  origversion: 2.4.107-8ubuntu1~20.04.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - aboll@debian.org
-  categories:
-    - x11
-- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: libdrm
   binnames:
@@ -4261,6 +4387,33 @@
   status: legacy
   maintainers:
     - debian-x@lists.debian.org
+    - aboll@debian.org
+  categories:
+    - x11
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm-common
+    - libdrm-tests
+    - libdrm2-udeb
+    - libdrm-intel1
+    - libdrm-nouveau2
+    - libdrm-radeon1
+    - libdrm-omap1
+    - libdrm-freedreno1
+    - libdrm-exynos1
+    - libdrm-tegra0
+    - libdrm-amdgpu1
+    - libdrm-etnaviv1
+  visiblename: libdrm
+  version: 2.4.107
+  origversion: 2.4.107-8ubuntu1~20.04.2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - aboll@debian.org
   categories:
     - x11
@@ -4474,7 +4627,34 @@
   visiblename: libdrm
   version: 2.4.131
   origversion: 2.4.131-1
-  status: outdated
+  status: legacy
+  maintainers:
+    - debian-x@lists.debian.org
+    - aboll@debian.org
+  categories:
+    - x11
+- repo: ubuntu_26_04
+  subrepo: resolute-updates/main
+  srcname: libdrm
+  binnames:
+    - libdrm-dev
+    - libdrm2
+    - libdrm-common
+    - libdrm-tests
+    - libdrm2-udeb
+    - libdrm-intel1
+    - libdrm-nouveau2
+    - libdrm-radeon1
+    - libdrm-omap1
+    - libdrm-freedreno1
+    - libdrm-exynos1
+    - libdrm-tegra0
+    - libdrm-amdgpu1
+    - libdrm-etnaviv1
+  visiblename: libdrm
+  version: 2.4.134
+  origversion: 2.4.134-3~ubuntu0.26.04.1
+  status: newest
   maintainers:
     - debian-x@lists.debian.org
     - aboll@debian.org
@@ -4534,6 +4714,90 @@
     - aboll@debian.org
   categories:
     - x11
+- repo: vaur
+  srcname: android-aarch64-libdrm
+  binname: android-aarch64-libdrm
+  visiblename: android-aarch64-libdrm
+  version: 2.4.131
+  origversion: 2.4.131-1
+  status: outdated
+  summary: Userspace interface to kernel DRM services (Android aarch64)
+  maintainers:
+    - pauliinamakinen@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: android-armv7a-eabi-libdrm
+  binname: android-armv7a-eabi-libdrm
+  visiblename: android-armv7a-eabi-libdrm
+  version: 2.4.131
+  origversion: 2.4.131-1
+  status: outdated
+  summary: Userspace interface to kernel DRM services (Android armv7a-eabi)
+  maintainers:
+    - mialopes@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: android-riscv64-libdrm
+  binname: android-riscv64-libdrm
+  visiblename: android-riscv64-libdrm
+  version: 2.4.131
+  origversion: 2.4.131-1
+  status: outdated
+  summary: Userspace interface to kernel DRM services (Android riscv64)
+  maintainers:
+    - larspersson@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: android-x86-64-libdrm
+  binname: android-x86-64-libdrm
+  visiblename: android-x86-64-libdrm
+  version: 2.4.131
+  origversion: 2.4.131-1
+  status: outdated
+  summary: Userspace interface to kernel DRM services (Android x86-64)
+  maintainers:
+    - henrietteevrard@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: android-x86-libdrm
+  binname: android-x86-libdrm
+  visiblename: android-x86-libdrm
+  version: 2.4.131
+  origversion: 2.4.131-1
+  status: outdated
+  summary: Userspace interface to kernel DRM services (Android x86)
+  maintainers:
+    - piotrmilczarczyk@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: lib32-libdrm-git
+  binname: lib32-libdrm-git
+  visiblename: lib32-libdrm-git
+  version: 2.4.114.r2.ge699b28b
+  origversion: 2.4.114.r2.ge699b28b-1
+  status: rolling
+  summary: Userspace interface to kernel DRM services, git 32-bit version
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - custom
+- repo: vaur
+  srcname: libdrm-git
+  binname: libdrm-git
+  visiblename: libdrm-git
+  version: 2.4.133.r2.gb8b7c57c
+  origversion: 2.4.133.r2.gb8b7c57c-2
+  status: rolling
+  summary: Userspace interface to kernel DRM services, master git version
+  maintainers:
+    - lone_wolf@aur
+  licenses:
+    - custom
 - repo: void_x86_64
   subrepo: x86_64
   srcname: libdrm
@@ -4580,18 +4844,9 @@
   version: 2.4.134
   origversion: 2.4.134-1
   status: newest
-  summary: Provides a user space library for accessing the DRM, direct rendering manager, on operating systems that support the ioctl interface
+  summary: Userspace interface to kernel DRM services
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q28975051
-  visiblename: libdrm
-  version: 2.4.134
-  origversion: null
-  status: newest
-  summary: a userspace library for accessing the DRM, direct rendering manager, on GNU/Linux, BSD and other operating systems that support the ioctl interface
-  licenses:
-    - Expat license
 - repo: xrepo
   srcname: libdrm
   visiblename: libdrm
